@@ -20,6 +20,7 @@
     "expo-constants": "~55.0.17",
     "expo-linking": "~55.0.17",
     "expo-status-bar": "~55.0.6",
+    "expo-updates": "~55.0.33",
     "formik": "^2.4.6",
     "graphql": "^16.10.0",
     "react": "19.2.0",
